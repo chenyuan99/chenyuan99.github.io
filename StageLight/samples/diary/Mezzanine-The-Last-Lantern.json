@@ -1,0 +1,53 @@
+{
+  "data": {
+    "diaryEntries": [
+      {
+        "id": "lantern-fiction-1",
+        "date": "2026-03-14T04:00:00Z",
+        "show": {
+          "name": "The Last Lantern"
+        },
+        "production": {
+          "theater": {
+            "name": "Willow Theatre",
+            "location": "New York"
+          }
+        },
+        "performanceTime": "19:30",
+        "seat": "Stalls B12",
+        "rating": 4.5,
+        "review": "The overture stayed with me.",
+        "notes": "第一盏灯亮了, 全场安静。\n小林轻声说：\"开始了。\"",
+        "customPerformanceTags": [
+          "First visit"
+        ],
+        "specialPerformanceTags": []
+      },
+      {
+        "id": "lantern-fiction-2",
+        "date": "2026-04-02T04:00:00Z",
+        "show": {
+          "name": "The Last Lantern"
+        },
+        "production": {
+          "theater": {
+            "name": "Willow Theatre",
+            "location": "New York"
+          }
+        },
+        "performanceTime": "14:00",
+        "seat": "Balcony F08",
+        "rating": 5,
+        "review": "The flute sounded different from the balcony.",
+        "notes": "从楼座看见了整条街。\n最后一句唱词后，是长笛。",
+        "customPerformanceTags": [
+          "Second visit",
+          "Cast, B"
+        ],
+        "specialPerformanceTags": [
+          "Matinee"
+        ]
+      }
+    ]
+  }
+}
