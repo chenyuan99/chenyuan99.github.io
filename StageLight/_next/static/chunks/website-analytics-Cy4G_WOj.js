@@ -1,0 +1,1 @@
+var e=`stagelight-analytics-consent`;function t(){try{return localStorage.getItem(e)===`granted`}catch{return!1}}export{e as n,t};
