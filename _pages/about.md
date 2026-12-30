@@ -10,7 +10,7 @@ redirect_from:
 
 Engineering
 ======
-Read the [blog]({{ '/year-archive/' | relative_url }}) or explore the [architecture notes]({{ '/architecture/' | relative_url }}), starting with [how OfferPlus saves a job]({{ '/architecture/offerplus/' | relative_url }}).
+Read the [blog]({{ '/year-archive/' | relative_url }}), starting with [how OfferPlus saves a job]({% post_url 2026-12-29-offerplus-architecture %}#system-diagram).
 
 Education
 ======

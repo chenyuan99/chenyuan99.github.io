@@ -3,9 +3,6 @@ title: "What does a passing test actually prove?"
 permalink: /posts/2026/12/reading-a-requirement/
 date: 2026-12-29
 excerpt: "A theme survives a component remount. Will it survive a browser reload? Two examples from OfferPlus show how to compare a requirement with what a test observes."
-author_profile: false
-sidebar:
-  nav: engineering
 tags:
   - OpenSpec
   - Testing
@@ -25,6 +22,6 @@ The migration started with a simpler discrepancy. A steering file said React 18 
 
 The [Saved Jobs guide](https://github.com/chenyuan99/offerplus/blob/develop/docs/Saved-Jobs.md) says a repeat save reuses a bookmark. A UI test can check that a form sends a valid request and displays the returned result. To establish *reuse*, save the same job twice and compare the identities of the two results. That check needs the part of the system that decides when two links represent the same job.
 
-The [OfferPlus Saved Jobs diagram]({{ '/architecture/offerplus/#system-diagram' | relative_url }}) shows where that decision happens. Follow the web path to the database, then compare it with a save from Chrome.
+The [OfferPlus Saved Jobs diagram]({% post_url 2026-12-29-offerplus-architecture %}#system-diagram) shows where that decision happens. Follow the web path to the database, then compare it with a save from Chrome.
 
-[All posts]({{ '/year-archive/' | relative_url }}) · [Architecture]({{ '/architecture/' | relative_url }})
+[All posts]({{ '/year-archive/' | relative_url }})

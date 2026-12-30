@@ -1,10 +1,10 @@
 ---
 title: "OfferPlus architecture"
-permalink: /architecture/offerplus/
+permalink: /posts/2026/12/offerplus-architecture/
+date: 2026-12-29
 excerpt: "How OfferPlus connects its clients, APIs and data stores, with a worked example of saving a job."
-author_profile: false
-sidebar:
-  nav: engineering
+comments: false
+share: false
 revision: 11c2c7d3476bf96bba35be14220f8c20715fac1f
 ---
 {% assign repo = 'https://github.com/chenyuan99/offerplus/blob/' | append: page.revision %}
@@ -73,4 +73,4 @@ Reviewed December 29, 2026 against [OfferPlus `{{ page.revision | slice: 0, 12 }
 - [Agent API routing]({{ repo }}/supabase/functions/agent-api/handler.ts#L162-L183) and [bookmark write]({{ repo }}/supabase/functions/agent-api/extension.ts#L129-L145)
 - [Saved Jobs guide]({{ repo }}/docs/Saved-Jobs.md) and [traceability checks for this revision](https://github.com/chenyuan99/offerplus/actions/runs/52637910504/job/162892116583)
 
-[All architecture pages]({{ '/architecture/' | relative_url }}) · [What does a passing test actually prove?]({% post_url 2026-12-29-reading-a-requirement %})
+[All posts]({{ '/year-archive/' | relative_url }}) · [What does a passing test actually prove?]({% post_url 2026-12-29-reading-a-requirement %})
