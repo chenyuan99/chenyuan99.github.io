@@ -1,21 +1,20 @@
 ---
+layout: archive
 title: "Architecture"
 permalink: /architecture/
 excerpt: "System diagrams and worked examples grounded in public source code."
-author_profile: false
-sidebar:
-  nav: engineering
+author_profile: true
 ---
 
-## [OfferPlus]({{ '/architecture/offerplus/' | relative_url }})
-{: #offerplus--saving-a-job}
+{% assign post = site.pages | where: "url", "/architecture/offerplus/" | first %}
+<div id="offerplus--saving-a-job">
+  {% include archive-single.html %}
+</div>
 
-Start with the system, then follow one job link through it. Both diagrams describe the same revision of the public code.
-
-- **[System overview]({{ '/architecture/offerplus/#system-overview' | relative_url }})** · How the web app, iOS app, extensions and developer tools reach Supabase, and where resume analysis and employer data fit.
-- **[Saved Jobs walkthrough]({{ '/architecture/offerplus/#system-diagram' | relative_url }})** · Why two links can lead to one bookmark, and when the dashboard opens an existing application instead.
+[System overview]({{ '/architecture/offerplus/#system-overview' | relative_url }}) · [Saved Jobs walkthrough]({{ '/architecture/offerplus/#system-diagram' | relative_url }})
 
 ## Further reading
+{: .archive__subtitle}
 
-- [OfferPlus documentation](https://github.com/chenyuan99/offerplus/tree/develop/docs) covers the API contract, Saved Jobs and resume analysis.
-- [The engineering blog]({{ '/year-archive/' | relative_url }}) follows requirements into the tests that check them.
+- [OfferPlus documentation](https://github.com/chenyuan99/offerplus/tree/develop/docs)
+- [Blog posts]({{ '/year-archive/' | relative_url }})
