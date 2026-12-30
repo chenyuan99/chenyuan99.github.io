@@ -11,9 +11,6 @@ main:
   - title: "Blog"
     url: /year-archive/
 
-  - title: "Architecture"
-    url: /architecture/
-
   - title: "Publications"
     url: /publications/
 
@@ -34,13 +31,3 @@ main:
     
   - title: "Guide"
     url: /markdown/
-
-engineering:
-  - title: "Engineering"
-    children:
-      - title: "Blog"
-        url: /year-archive/
-      - title: "Architecture"
-        url: /architecture/
-      - title: "OfferPlus"
-        url: /architecture/offerplus/
