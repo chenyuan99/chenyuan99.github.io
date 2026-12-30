@@ -1,6 +1,6 @@
 ---
 title: "PaperHub - Research in the AI Era"
-excerpt: "ResearchGate in AI era - A platform for AI-enhanced academic research<br/><img src='/images/paperhub.png'>"
+excerpt: "ResearchGate in AI era - A platform for AI-enhanced academic research<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/paperhub.png'>"
 collection: portfolio
 ---
 

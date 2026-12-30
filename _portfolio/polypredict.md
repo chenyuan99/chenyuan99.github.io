@@ -1,6 +1,6 @@
 ---
 title: "PolyPredict"
-excerpt: "A TypeScript-based prediction application created with StackBlitz<br/><img src='/images/polypredict.png'>"
+excerpt: "A TypeScript-based prediction application created with StackBlitz<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/polypredict.png'>"
 collection: portfolio
 ---
 
