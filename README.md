@@ -49,6 +49,8 @@ When you are initially working on your website, it is very useful to be able to 
     ```
     then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and open `.gitignore` then add `vendor` inside it.
 
+1. The Pages build serves the checked-in JavaScript bundle. After editing the navigation or theme scripts, run `npm install --ignore-scripts` and `npm run build:js`, then include `assets/js/main.min.js` with the source changes.
+
 1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
     You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
 
@@ -89,7 +91,7 @@ This repository was forked (then detached) by [Stuart Geiger](https://github.com
 
 If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+When synchronizing this site with Academic Pages, keep the personal configuration, JSON CV and StageLight files. The workflow in `.github/workflows/pages.yml` builds with GitHub Pages and copies the prebuilt StageLight site separately.
 
 ---
 <div align="center">
