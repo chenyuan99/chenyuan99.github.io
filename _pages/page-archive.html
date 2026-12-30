@@ -11,7 +11,4 @@ redirect_from:
 ---
 
 {% include base_path %}
-{% for post in site.pages %}
-  {% if post.sitemap == false or post.title == nil %}{% continue %}{% endif %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include archive-pages.html %}

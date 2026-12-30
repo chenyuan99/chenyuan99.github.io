@@ -50,15 +50,6 @@
 
 .page__content {
 
-  h2, h3 {
-    scroll-margin-top: $masthead-height;
-
-    // Without the menu script, the site title can wrap to a second line.
-    .no-js & {
-      scroll-margin-top: $masthead-height + 20px;
-    }
-  }
-
   h2 {
     padding-bottom: 0.5em;
     border-bottom: 1px solid var(--global-border-color);
@@ -113,6 +104,53 @@
   blockquote + .small {
     margin-top: -1.5em;
     padding-left: 1.25rem;
+  }
+}
+
+.page__content,
+.archive {
+  :is(h1, h2, h3, h4, h5, h6)[id] {
+    scroll-margin-block-start: $masthead-height;
+
+    // The site title may wrap when all navigation links stay visible.
+    .no-js & {
+      scroll-margin-block-start: $masthead-height + 20px;
+    }
+
+    > a[href^="#"]:empty {
+      display: inline-block;
+      margin-inline-end: 0.35em;
+      padding-inline: 0.2em;
+      font-size: 0.8em;
+      text-decoration: none;
+
+      &.heading-permalink {
+        margin-inline: 0.35em 0;
+      }
+
+      &::before {
+        font: var(--fa-font-solid);
+        content: "\f0c1";
+        content: "\f0c1" / "Permalink";
+      }
+
+      &:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+      }
+    }
+
+    @media (hover: hover) {
+      > a[href^="#"]:empty {
+        opacity: 0;
+        transition: opacity 0.2s ease-in-out;
+      }
+
+      &:hover > a[href^="#"]:empty,
+      > a[href^="#"]:empty:focus-visible {
+        opacity: 1;
+      }
+    }
   }
 }
 

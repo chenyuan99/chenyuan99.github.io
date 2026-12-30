@@ -66,11 +66,22 @@
   }
 }
 
-// Without the overflow menu script, keep all links reachable on narrow screens.
+// Keep the menu reachable if the overflow script is disabled.
 .no-js .greedy-nav {
   overflow-x: auto;
 
-  button, #theme-toggle {
+  > .greedy-nav__toggle, #theme-toggle {
     display: none;
   }
+}
+
+.masthead__menu-item.selected a {
+  color: var(--global-text-color);
+  font-weight: 700;
+  border-bottom: 2px solid var(--global-text-color);
+}
+
+.masthead__menu-item.selected a:hover {
+  color: var(--global-text-color);
+  border-bottom: 2px solid var(--global-text-color);
 }
