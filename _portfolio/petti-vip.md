@@ -1,6 +1,6 @@
 ---
 title: "Petti.vip - Pet Food Recommendation"
-excerpt: "A Web App to recommend possible food packages for pets based on user uploaded images using Machine Learning Algorithms<br/><img src='/images/petti.png'>"
+excerpt: "A Web App to recommend possible food packages for pets based on user uploaded images using Machine Learning Algorithms<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/petti.png'>"
 collection: portfolio
 ---
 

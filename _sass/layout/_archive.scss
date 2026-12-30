@@ -66,6 +66,12 @@
   }
 }
 
+.portfolio-thumbnail {
+  display: block;
+  margin-top: 0.75em;
+  border-radius: $border-radius;
+}
+
 .archive__item-teaser {
   border-radius: $border-radius;
   overflow: hidden;
