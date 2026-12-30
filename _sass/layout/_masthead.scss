@@ -65,3 +65,12 @@
     font-weight: 700;
   }
 }
+
+// Without the overflow menu script, keep all links reachable on narrow screens.
+.no-js .greedy-nav {
+  overflow-x: auto;
+
+  button, #theme-toggle {
+    display: none;
+  }
+}

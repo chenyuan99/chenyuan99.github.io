@@ -1,0 +1,40 @@
+- topic: Specifications and testing
+  articles:
+    - title: How I migrated from Kiro steering to OpenSpec and Duvet
+      url: https://github.com/chenyuan99/openspec-duvet-skill/blob/main/docs/blog/from-kiro-steering-to-openspec-and-duvet.md
+      source: GitHub
+      summary: A stale React version in a project guide led to a closer look at which facts belong in a manifest, a specification or a test.
+- topic: Web graphics
+  articles:
+    - title: "How I Built a Walkable Virginia Tech Campus in the Browser"
+      url: https://yuanchentech.medium.com/how-i-built-a-walkable-virginia-tech-campus-in-the-browser-cb4f070d6224
+      source: Medium
+      summary: How much stonework can a browser draw? A look at modeling Burruss Hall in Blender and rendering a walkable campus with WebGL.
+- topic: StageLight on iOS
+  articles:
+    - title: "The Ticket Says 7:30 PM. Should an iOS App Save 07:30?"
+      url: https://yuanchentech.medium.com/the-ticket-says-7-30-pm-should-an-ios-app-save-07-30-e8b1ec9ff115
+      source: Medium · members only
+      summary: How to catch a twelve-hour error by comparing the extracted curtain time with the complete time printed on a ticket.
+    - title: "Keeping All Four Corners: How StageLight Saves a Program Photo on iOS"
+      url: https://medium.com/yuans-blog/keeping-all-four-corners-how-stagelight-saves-a-program-photo-on-ios-f4a77fa7f302
+      source: Medium · members only
+      summary: How the photo pipeline scales a theatre program without cropping its edges, and what happens to the JPEG if saving the diary entry fails.
+    - title: "Three Theatre Visits, One Spotlight: Building an Idempotent Reward in Swift"
+      url: https://medium.com/yuans-blog/three-theatre-visits-one-spotlight-building-an-idempotent-reward-in-swift-24b2c7da5f71
+      source: Medium · members only
+      summary: A SwiftData milestone makes it possible to retry an interrupted award without giving the same spotlight twice.
+- topic: Distributed systems
+  articles:
+    - title: "Reusing a Spark driver from Akka vs. Spark Connect"
+      url: https://medium.com/yuans-blog/reusing-a-spark-driver-from-akka-vs-spark-connect-820049582362
+      source: Medium
+      summary: Trace an Akka request through two deployments and see what changes when the Spark driver moves out of the application process.
+    - title: "Apache Gravitino: A Groundbreaking Metadata Management Component"
+      url: https://yuanchentech.medium.com/apache-gravitino-a-groundbreaking-metadata-management-component-6a5337574ec2
+      source: Medium
+      summary: A tour of the metadata layer that gives applications a shared view across different data sources.
+    - title: "Apache Ignite：分布式计算与存储的强大利器"
+      url: https://medium.com/yuans-blog/apache-ignite-%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97%E4%B8%8E%E5%AD%98%E5%82%A8%E7%9A%84%E5%BC%BA%E5%A4%A7%E5%88%A9%E5%99%A8-924d3df43007
+      source: Medium
+      summary: An introduction in Chinese to in-memory storage, distributed computation and SQL queries in Ignite.
