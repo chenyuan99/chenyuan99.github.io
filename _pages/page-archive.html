@@ -3,9 +3,15 @@ layout: archive
 title: "Page Archive"
 permalink: /page-archive/
 author_profile: false
+redirect_from:
+  - /archive-layout-with-content/
+  - /non-menu-page/
+  - /nmp/
+  - /nmp.html
 ---
 
 {% include base_path %}
 {% for post in site.pages %}
+  {% if post.sitemap == false or post.title == nil %}{% continue %}{% endif %}
   {% include archive-single.html %}
 {% endfor %}

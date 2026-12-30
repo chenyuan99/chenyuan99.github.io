@@ -3,9 +3,18 @@ layout: archive
 title: "Talks and presentations"
 permalink: /talks/
 author_profile: true
+redirect_from:
+  - /talks/2012-03-01-talk-1
+  - /talks/2013-03-01-tutorial-1
+  - /talks/2014-02-01-talk-2
+  - /talks/2014-03-01-talk-3
+  - /talkmap.html
+  - /talkmap/map.html
 ---
 
-{% if site.talkmap_link == true %}
+{% if site.talks.size == 0 %}
+  <p>No talks listed yet. Browse the <a href="{{ '/year-archive/' | relative_url }}">engineering blog</a>.</p>
+{% elsif site.talkmap_link == true %}
 
 <p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
 

@@ -66,6 +66,18 @@ docker compose up
 
 You should now be able to access the website from `localhost:4000`.
 
+## Engineering writing
+
+Local posts in `_posts/` appear in the year archive and Atom feed. Add summaries and original links for external articles to `_data/writing.yml`. Archived template examples stay in `_examples/` or have `published: false`. The CV generator reads every Markdown file in the collection folders, so keep sample publications, talks and teaching records outside those folders.
+
+For an OfferPlus update, compare the public code and tests with the walkthrough in `_pages/offerplus.md`. Update its revision, review date, citations and text alternative together. Edit the Mermaid source in `assets/diagrams/offerplus.mmd`, then render the static image locally with Mermaid CLI 11.17.1 and Chromium.
+
+```sh
+mmdc -i assets/diagrams/offerplus.mmd -o assets/diagrams/offerplus.png -s 2 -w 1100
+```
+
+Check the image and source link in the built site. The diagram works without client-side JavaScript.
+
 # Maintenance
 
 Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).

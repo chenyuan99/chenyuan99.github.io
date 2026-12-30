@@ -1,0 +1,48 @@
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "fontFamily": "Arial, sans-serif",
+    "fontSize": "17px",
+    "edgeLabelBackground": "#f2f6f8",
+    "lineColor": "#476274",
+    "clusterBkg": "#f2f6f8",
+    "clusterBorder": "#b6cad5"
+  },
+  "flowchart": {
+    "htmlLabels": true,
+    "subGraphTitleMargin": {
+      "top": 8,
+      "bottom": 12
+    },
+    "curve": "linear",
+    "nodeSpacing": 32,
+    "rankSpacing": 42,
+    "padding": 12
+  },
+  "fontFamily": "Arial, sans-serif"
+}}%%
+flowchart TB
+  subgraph clients["Clients"]
+    web("Web dashboard")
+    panel("Chrome panel")
+    cli("swelist CLI")
+  end
+  subgraph service["Supabase"]
+    rpc("Signed-in database call<br/>tailor_listing")
+    api("Agent API<br/>Edge Function")
+    history("Check job history")
+    application("Existing application")
+    bookmark("Create or reuse bookmark")
+    web --> rpc --> history
+    panel --> api
+    cli --> api
+    history -->|Exact match| application
+    history -->|No exact match| bookmark
+    api --> bookmark
+  end
+  classDef client fill:#fff,stroke:#4e7288,color:#1b394a
+  classDef logic fill:#dceef6,stroke:#4683a4,color:#153f55
+  classDef result fill:#def4ea,stroke:#2d8069,color:#124a3d
+  class web,panel,cli client
+  class rpc,api,history logic
+  class application,bookmark result
