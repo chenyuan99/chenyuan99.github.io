@@ -1,0 +1,51 @@
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "fontFamily": "Arial, sans-serif",
+    "fontSize": "17px",
+    "edgeLabelBackground": "#f2f6f8",
+    "lineColor": "#476274",
+    "clusterBkg": "#f2f6f8",
+    "clusterBorder": "#b6cad5"
+  },
+  "flowchart": {
+    "htmlLabels": true,
+    "subGraphTitleMargin": {
+      "top": 8,
+      "bottom": 12
+    },
+    "curve": "linear",
+    "nodeSpacing": 25,
+    "rankSpacing": 45,
+    "padding": 12
+  },
+  "fontFamily": "Arial, sans-serif"
+}}%%
+flowchart TB
+  web("Web app<br/>Local matching")
+  ios("iOS app<br/>Share · Widget")
+  mcp("Local MCP<br/>server")
+  agent("Chrome panel<br/>swelist CLI")
+
+  web -.-> ai("AI features<br/>Edge Functions")
+  web --> files("Supabase Storage<br/>Uploaded files")
+  web --> session("Signed-in client requests")
+  ios --> session
+  mcp --> session
+  agent --> api("Agent API<br/>Edge Function")
+
+  ai -.-> provider("OpenAI API<br/>With consent")
+  session --> auth("Supabase Auth<br/>User sessions")
+  session --> data("Supabase Data API<br/>Tables and RPCs")
+  api --> data
+  data --> db[("PostgreSQL<br/>Applications · Bookmarks<br/>Employer summaries")]
+  batch("Python batch<br/>H-1B summaries") -. Import .-> db
+
+  classDef client fill:#fff,stroke:#4e7288,color:#1b394a
+  classDef logic fill:#dceef6,stroke:#4683a4,color:#153f55
+  classDef store fill:#def4ea,stroke:#2d8069,color:#124a3d
+  classDef extra fill:#fff5e4,stroke:#b67c28,color:#704400
+  class web,ios,mcp,agent,session client
+  class auth,api,data logic
+  class db,files store
+  class provider,ai,batch extra

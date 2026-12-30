@@ -7,13 +7,13 @@ sidebar:
   nav: engineering
 ---
 
-Follow one action across a system, from the first click to the stored result. Each diagram links to the code behind it and records the revision reviewed.
+## [OfferPlus]({{ '/architecture/offerplus/' | relative_url }})
+{: #offerplus--saving-a-job}
 
-## [OfferPlus · Saving a job]({{ '/architecture/offerplus/' | relative_url }})
+Start with the system, then follow one job link through it. Both diagrams describe the same revision of the public code.
 
-What happens if you save the same posting twice, or if you already applied? Follow a job from the web dashboard, Chrome panel or command line to PostgreSQL. See where those paths converge and why the web app can return an existing application.
-
-[View the system diagram]({{ '/architecture/offerplus/#system-diagram' | relative_url }})
+- **[System overview]({{ '/architecture/offerplus/#system-overview' | relative_url }})** · How the web app, iOS app, extensions and developer tools reach Supabase, and where resume analysis and employer data fit.
+- **[Saved Jobs walkthrough]({{ '/architecture/offerplus/#system-diagram' | relative_url }})** · Why two links can lead to one bookmark, and when the dashboard opens an existing application instead.
 
 ## Further reading
 
