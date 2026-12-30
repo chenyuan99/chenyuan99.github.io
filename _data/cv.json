@@ -65,58 +65,58 @@
     {
       "name": "BenchmarkLLM",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "A project for benchmarking and evaluating Large Language Models<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/benchmarkllm.png'>"
+      "description": "A project for benchmarking and evaluating Large Language Models<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/benchmarkllm.png'>"
     },
     {
       "name": "Card Art Studio",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "A creative tool for generating and customizing digital card art<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/card-art.png'>"
+      "description": "A creative tool for generating and customizing digital card art<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/card-art.png'>"
     },
     {
       "name": "openPark - Parking Spot Detection",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "Open Source Parking Spot Detection using satellite/drone vision data<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/openpark.png'>"
+      "description": "Open Source Parking Spot Detection using satellite/drone vision data<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/openpark.png'>"
     },
     {
       "name": "OpenRisk - Automated Risk Management",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "Automate Risk Office with AI<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/openrisk.png'>"
+      "description": "Automate Risk Office with AI<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/openrisk.png'>"
     },
     {
       "name": "OwlSavesCats - HackRice11 Project",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "A project developed during HackRice11 hackathon<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/owlsavescats.png'>"
+      "description": "A project developed during HackRice11 hackathon<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/owlsavescats.png'>"
     },
     {
       "name": "PaperHub - Research in the AI Era",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "ResearchGate in AI era - A platform for AI-enhanced academic research<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/paperhub.png'>"
+      "description": "ResearchGate in AI era - A platform for AI-enhanced academic research<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/paperhub.png'>"
     },
     {
       "name": "Petti.vip - Pet Food Recommendation",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "A Web App to recommend possible food packages for pets based on user uploaded images using Machine Learning Algorithms<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/petti.png'>"
+      "description": "A Web App to recommend possible food packages for pets based on user uploaded images using Machine Learning Algorithms<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/petti.png'>"
     },
     {
       "name": "PolyPredict",
       "category": "portfolio",
-      "date": "",
+      "date": "2025-03-13",
       "url": "",
-      "description": "A TypeScript-based prediction application created with StackBlitz<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/polypredict.png'>"
+      "description": "A TypeScript-based prediction application created with StackBlitz<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/polypredict.png'>"
     }
   ]
 }

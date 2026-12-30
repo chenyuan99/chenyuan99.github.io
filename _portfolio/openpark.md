@@ -1,6 +1,7 @@
 ---
 title: "openPark - Parking Spot Detection"
-excerpt: "Open Source Parking Spot Detection using satellite/drone vision data<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/openpark.png'>"
+date: 2025-03-13
+excerpt: "Open Source Parking Spot Detection using satellite/drone vision data<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/openpark.png'>"
 collection: portfolio
 ---
 

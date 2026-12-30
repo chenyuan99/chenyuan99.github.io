@@ -1,6 +1,7 @@
 ---
 title: "BenchmarkLLM"
-excerpt: "A project for benchmarking and evaluating Large Language Models<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/benchmarkllm.png'>"
+date: 2025-03-13
+excerpt: "A project for benchmarking and evaluating Large Language Models<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/benchmarkllm.png'>"
 collection: portfolio
 ---
 

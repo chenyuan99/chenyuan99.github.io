@@ -1,6 +1,7 @@
 ---
 title: "Card Art Studio"
-excerpt: "A creative tool for generating and customizing digital card art<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/card-art.png'>"
+date: 2025-03-13
+excerpt: "A creative tool for generating and customizing digital card art<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/card-art.png'>"
 collection: portfolio
 ---
 
