@@ -4,29 +4,24 @@
     "email": "",
     "phone": "",
     "website": "https://yuanchen.io",
-    "summary": "Currently employed at Barclays Investment Bank. Short biography for the left-hand sidebar",
+    "summary": "Currently employed at Barclays Investment Bank. Backend software engineer building data pipelines and developer tools.",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
+      "city": "",
       "countryCode": "US",
       "region": ""
     },
     "profiles": [
       {
-        "network": "Google Scholar",
-        "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-      },
-      {
-        "network": "ORCID",
-        "username": "",
-        "url": "http://orcid.org/yourorcidurl"
-      },
-      {
         "network": "GitHub",
         "username": "chenyuan99",
         "url": "https://github.com/chenyuan99"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "yuancc",
+        "url": "https://www.linkedin.com/in/yuancc"
       }
     ]
   },
