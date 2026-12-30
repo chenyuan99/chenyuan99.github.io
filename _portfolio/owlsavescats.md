@@ -1,6 +1,7 @@
 ---
 title: "OwlSavesCats - HackRice11 Project"
-excerpt: "A project developed during HackRice11 hackathon<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/owlsavescats.png'>"
+date: 2025-03-13
+excerpt: "A project developed during HackRice11 hackathon<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/owlsavescats.png'>"
 collection: portfolio
 ---
 

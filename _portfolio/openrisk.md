@@ -1,6 +1,7 @@
 ---
 title: "OpenRisk - Automated Risk Management"
-excerpt: "Automate Risk Office with AI<img class='portfolio-thumbnail' alt='' width='200' height='120' src='/images/openrisk.png'>"
+date: 2025-03-13
+excerpt: "Automate Risk Office with AI<br/><img class='portfolio-thumbnail' alt='' width='500' height='300' src='/images/openrisk.png'>"
 collection: portfolio
 ---
 
