@@ -70,13 +70,14 @@ You should now be able to access the website from `localhost:4000`.
 
 Local posts in `_posts/` appear in the year archive and Atom feed. Add summaries and original links for external articles to `_data/writing.yml`. Archived template examples stay in `_examples/` or have `published: false`. The CV generator reads every Markdown file in the collection folders, so keep sample publications, talks and teaching records outside those folders.
 
-For an OfferPlus update, compare the public code and tests with the walkthrough in `_pages/offerplus.md`. Update its revision, review date, citations and text alternative together. Edit the Mermaid source in `assets/diagrams/offerplus.mmd`, then render the static image locally with Mermaid CLI 11.17.1 and Chromium.
+For an OfferPlus update, compare the public code and tests with the walkthrough in `_pages/offerplus.md`. Update its revision, review date, citations and text alternative together. Use `offerplus-overview.mmd` for the system and `offerplus.mmd` for the Saved Jobs walkthrough. Render each changed diagram locally with Mermaid CLI 11.17.1 and Chromium.
 
 ```sh
+mmdc -i assets/diagrams/offerplus-overview.mmd -o assets/diagrams/offerplus-overview.png -s 2 -w 1100
 mmdc -i assets/diagrams/offerplus.mmd -o assets/diagrams/offerplus.png -s 2 -w 1100
 ```
 
-Check the image and source link in the built site. The diagram works without client-side JavaScript.
+Check both images and their source links in the built site. Each diagram works without client-side JavaScript.
 
 # Maintenance
 
